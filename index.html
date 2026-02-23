@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mutuelle Yapadaj - Inscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="form-container">
+        <h1>Formulaire d'inscription à la mutuelle Yapadaj</h1>
+        
+        <img src="https://via.placeholder.com/500x250?text=Seniors+Jardinage" alt="Seniors jardinage" style="width:100%; border-radius:5px; margin-bottom:15px;">
+
+        <form id="mutuelleForm">
+            <div class="input-group">
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" required placeholder="Ex: Cordelet">
+            </div>
+
+            <div class="input-group">
+                <label for="prenom">Prénom :</label>
+                <input type="text" id="prenom" required placeholder="Ex: Nolhan">
+            </div>
+
+            <div class="input-group">
+                <label for="age">Âge :</label>
+                <input type="number" id="age" required min="18" max="110">
+            </div>
+
+            <fieldset>
+                <legend>Questionnaire de Santé</legend>
+                
+                <p>1. Avez-vous des antécédents familiaux de maladies graves ?</p>
+                <label><input type="radio" name="q1" value="Oui" required> Oui</label>
+                <label><input type="radio" name="q1" value="Non"> Non</label>
+
+                <p>2. Pratiquez-vous un sport à risque ?</p>
+                <label><input type="radio" name="q2" value="Oui" required> Oui</label>
+                <label><input type="radio" name="q2" value="Non"> Non</label>
+            </fieldset>
+
+            <button type="submit" id="btn-envoyer">Envoyer</button>
+        </form>
+    </div>
+
+    <div id="resultat-container" style="display:none;">
+        <div class="header-resultat">Résultat de l'Inscription</div>
+        <div class="content-resultat">
+            <p id="result-text"></p>
+            <p class="mention">Cette estimation s'appuie sur le questionnaire précédent, en attendant la vérification de votre dossier complet.</p>
+            <a href="#" onclick="location.reload()" class="retour-link">Retour au formulaire</a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
